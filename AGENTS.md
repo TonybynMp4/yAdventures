@@ -16,9 +16,10 @@ Written in TypeScript with [Sandstone](https://sandstone.dev) 1.2 (which targets
   semver tag like `1.2.0` or `v1.2.0`) reruns those jobs, then publishes `yAdventures-<tag>.zip`
   with `.github/release-notes.md` plus the commits since the last version tag.
 - Commits: [Conventional Commits](https://www.conventionalcommits.org) (`feat:`, `fix:`, `test:`,
-  `ci:`, `docs:`, `chore:`...), checked by commitlint (`commitlint.config.ts`). `bun install` points
-  git at `.githooks/`, whose `commit-msg` hook runs it and whose `pre-commit` hook refuses unsigned
-  commits; `commitlint.yml` checks pushes to master, PR commits and PR titles (squash merges use the title).
+  `ci:`, `docs:`, `chore:`...), checked by commitlint (`commitlint.config.ts`). `bun install` sets up
+  [prek](https://prek.j178.dev) hooks (`.pre-commit-config.yaml`): commitlint on each message, file
+  checks (actionlint, shellcheck, JSON/YAML, whitespace) on commit and in `prek.yml` in CI, and a
+  signature check on push; `commitlint.yml` checks pushes to master, PR commits and PR titles (squash merges use the title).
 - Sandstone docs: https://sandstone.dev, and the typed API in `node_modules/sandstone/src`.
 
 ## Sources of information

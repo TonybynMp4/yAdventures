@@ -14,7 +14,7 @@ mkdir -p "$DIR"; cd "$DIR"
 fetch_server_jar
 rm -rf world log.txt
 mkdir -p world/datapacks
-cp -r "$PACK" world/datapacks/yadv
+cp -R "$PACK" world/datapacks/yadv
 echo eula=true > eula.txt
 printf '%s\n' level-seed=12345 pause-when-empty-seconds=0 server-port=25598 > server.properties
 
