@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Boots a 26.3 server with the built datapack, checks load, detection, max health and the campfire
+# Boots a 26.4 server with the built datapack, checks load, detection, max health and the campfire
 # scan, and fails on any load or runtime error.
 # Usage: scripts/load-test.sh [workdir]   (needs Java 25 on PATH and a built .sandstone/output)
 set -euo pipefail
