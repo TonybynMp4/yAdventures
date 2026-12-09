@@ -11,10 +11,14 @@ Written in TypeScript with [Sandstone](https://sandstone.dev) 1.2 (which targets
 - Commands must only be emitted inside an `MCFunction` body. Objective names get the
   namespace prefix (`Objective.create('compat')` is `yadventures.compat`); keep them
   stable, existing worlds rely on them.
-- CI: `.github/workflows/build.yml` typechecks, builds and load-tests every push/PR, and uploads
+- CI: `.github/workflows/build.yml` typechecks, builds and load-tests every PR and push to master, and uploads
   the pack as an artifact. `release.yml` (run by hand with a patch/minor/major bump, or on pushing a
   semver tag like `1.2.0` or `v1.2.0`) reruns those jobs, then publishes `yAdventures-<tag>.zip`
   with `.github/release-notes.md` plus the commits since the last version tag.
+- Commits: [Conventional Commits](https://www.conventionalcommits.org) (`feat:`, `fix:`, `test:`,
+  `ci:`, `docs:`, `chore:`...), checked by commitlint (`commitlint.config.ts`). `bun install` points
+  git at `.githooks/`, whose `commit-msg` hook runs it and whose `pre-commit` hook refuses unsigned
+  commits; `commitlint.yml` checks pushes to master, PR commits and PR titles (squash merges use the title).
 - Sandstone docs: https://sandstone.dev, and the typed API in `node_modules/sandstone/src`.
 
 ## Sources of information

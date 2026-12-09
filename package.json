@@ -12,6 +12,8 @@
     "prepare": "git config core.hooksPath .githooks && chmod +x .githooks/*"
   },
   "devDependencies": {
+    "@commitlint/cli": "^21.2.4",
+    "@commitlint/config-conventional": "^21.2.4",
     "@types/bun": "latest",
     "sandstone-cli": "^2.6.9",
     "typescript": "^7.0.2"
