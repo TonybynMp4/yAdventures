@@ -8,7 +8,8 @@
   "scripts": {
     "build": "sand build",
     "watch": "sand watch",
-    "typecheck": "tsc -p ."
+    "typecheck": "tsc -p .",
+    "prepare": "git config core.hooksPath .githooks && chmod +x .githooks/*"
   },
   "devDependencies": {
     "@types/bun": "latest",
