@@ -6,7 +6,7 @@ export default {
     datapack: {
       // CI sets PACK_VERSION (the release tag, or dev-<sha>)
       description: `yAdventures ${process.env.PACK_VERSION ?? 'dev'}`,
-      packFormat: 121,
+      packFormat: 129,
     },
   },
   onConflict: {

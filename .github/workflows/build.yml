@@ -51,7 +51,7 @@ jobs:
           path: .sandstone/output/datapack
           if-no-files-found: error
 
-  # Boots a 26.3 server with the datapack and fails on any load or runtime error
+  # Boots a 26.4 server with the datapack and fails on any load or runtime error
   load-test:
     needs: build
     runs-on: ubuntu-latest

@@ -1,13 +1,13 @@
 # yAdventures
 
-Datapack for Minecraft Java 26.3, meant to be published (data pack format 121).
+Datapack for Minecraft Java 26.4, meant to be published (data pack format 129).
 Written in TypeScript with [Sandstone](https://sandstone.dev) 1.2 (which targets 26.3).
 
 - Source: `src/` (entry `src/index.ts`), config in `sandstone.config.ts`.
 - Build: `bun run build > /dev/null 2>&1`, output goes to `.sandstone/output/datapack/`
   (log in `.sandstone/`). `bun run watch` rebuilds on change.
 - Typecheck: `bun run typecheck`
-- Load test: `scripts/load-test.sh` boots a real 26.3 server with the built pack (needs Java 25).
+- Load test: `scripts/load-test.sh` boots a real 26.4 server with the built pack (needs Java 25).
 - Commands must only be emitted inside an `MCFunction` body. Objective names get the
   namespace prefix (`Objective.create('compat')` is `yadventures.compat`); keep them
   stable, existing worlds rely on them.
@@ -43,4 +43,4 @@ before relying on memory — data-driven mechanics change a lot between versions
   [Recipe](https://minecraft.wiki/w/Recipe_(Java_Edition)), entity and item pages).
 
 When the two disagree or are vague, prefer minecraft.wiki for exact formats, and confirm
-against the game itself (a test server, or the decompiled 26.3 jar) when it matters.
+against the game itself (a test server, or the decompiled 26.4 jar) when it matters.
